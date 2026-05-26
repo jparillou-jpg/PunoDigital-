@@ -1,0 +1,322 @@
+{
+  "destinos": [
+    {
+      "id": 1,
+      "nombre": "Lago Titicaca",
+      "categoria": "naturaleza",
+      "descripcion": "El lago navegable más alto del mundo, ubicado a 3,810 metros sobre el nivel del mar. Compartido entre Perú y Bolivia, es considerado cuna de la civilización inca según la mitología andina. Sus aguas azul intenso contrastan con el cielo altiplánico creando paisajes de ensueño.",
+      "descripcionCorta": "El lago navegable más alto del mundo a 3,810 m.s.n.m.",
+      "ubicacion": "Provincia de Puno",
+      "altitud": "3,810 m.s.n.m.",
+      "dato": "Tiene una superficie de 8,372 km² y una profundidad máxima de 281 metros.",
+      "actividades": ["Navegación", "Pesca artesanal", "Kayak", "Observación de aves", "Fotografía"],
+      "imagen": "images/titicaca.jpg",
+      "coordenadas": { "lat": -15.8402, "lng": -69.9535 },
+      "precioReferencial": 50
+    },
+    {
+      "id": 2,
+      "nombre": "Islas Flotantes de los Uros",
+      "categoria": "cultural",
+      "descripcion": "Islas artificiales construidas con totora, una planta acuática que crece en el Lago Titicaca. Los Uros, pueblo ancestral anterior a los incas, mantienen vivas sus tradiciones construyendo y renovando continuamente estas islas. Cada isla alberga entre 3 y 10 familias que viven de la pesca, caza y turismo.",
+      "descripcionCorta": "Islas artificiales de totora, hogar del pueblo Uro ancestral.",
+      "ubicacion": "Lago Titicaca, a 6 km de Puno",
+      "altitud": "3,810 m.s.n.m.",
+      "dato": "Existen aproximadamente 90 islas flotantes habitadas por cerca de 2,000 personas.",
+      "actividades": ["Visita cultural", "Paseo en balsa de totora", "Artesanía textil", "Convivencia comunitaria"],
+      "imagen": "images/uros.jpg",
+      "coordenadas": { "lat": -15.8167, "lng": -69.9667 },
+      "precioReferencial": 30
+    },
+    {
+      "id": 3,
+      "nombre": "Isla Taquile",
+      "categoria": "cultural",
+      "descripcion": "Conocida como la 'Isla de los Hombres que Tejen', Taquile es famosa mundialmente por su arte textil, declarado Patrimonio Cultural Inmaterial de la Humanidad por la UNESCO en 2005. Los hombres tejen los característicos chullos (gorros) desde niños, mientras las mujeres hilan y tejen las fajas y mantas.",
+      "descripcionCorta": "La isla de los hombres que tejen, Patrimonio UNESCO.",
+      "ubicacion": "Lago Titicaca, a 35 km de Puno",
+      "altitud": "3,950 m.s.n.m.",
+      "dato": "El arte textil de Taquile fue declarado Patrimonio Inmaterial de la Humanidad por UNESCO en 2005.",
+      "actividades": ["Trekking", "Compra de textiles", "Gastronomía local", "Miradores panorámicos"],
+      "imagen": "images/taquile.jpg",
+      "coordenadas": { "lat": -15.7667, "lng": -69.6833 },
+      "precioReferencial": 40
+    },
+    {
+      "id": 4,
+      "nombre": "Isla Amantaní",
+      "categoria": "cultural",
+      "descripcion": "La isla más grande del sector peruano del Titicaca, conocida por su turismo vivencial. Los visitantes se hospedan en casas de familias locales, participan en actividades agrícolas y ceremonias tradicionales. En la cima de la isla se encuentran los templos de Pachatata (Padre Tierra) y Pachamama (Madre Tierra).",
+      "descripcionCorta": "Turismo vivencial en la isla más grande del Titicaca peruano.",
+      "ubicacion": "Lago Titicaca, a 40 km de Puno",
+      "altitud": "4,150 m.s.n.m.",
+      "dato": "Sus habitantes mantienen un sistema de reciprocidad comunitaria llamado 'Ayni'.",
+      "actividades": ["Turismo vivencial", "Trekking a templos", "Ceremonias andinas", "Astronomía nocturna"],
+      "imagen": "images/amantani.jpg",
+      "coordenadas": { "lat": -15.6667, "lng": -69.7167 },
+      "precioReferencial": 60
+    },
+    {
+      "id": 5,
+      "nombre": "Complejo Arqueológico de Sillustani",
+      "categoria": "arqueologia",
+      "descripcion": "Necrópolis pre-inca e inca ubicada a orillas de la laguna Umayo. Alberga impresionantes chullpas (torres funerarias) de hasta 12 metros de altura, construidas por las culturas Colla, Lupaca e Inca. Las chullpas más elaboradas presentan técnicas de construcción que desafían la ingeniería moderna.",
+      "descripcionCorta": "Torres funerarias pre-incas junto a la laguna Umayo.",
+      "ubicacion": "Atuncolla, a 34 km de Puno",
+      "altitud": "3,880 m.s.n.m.",
+      "dato": "La Chullpa del Lagarto mide 12 metros y tiene un lagarto tallado en relieve en su pared.",
+      "actividades": ["Recorrido arqueológico", "Fotografía", "Observación de la laguna Umayo", "Avistamiento de vicuñas"],
+      "imagen": "images/sillustani.jpg",
+      "coordenadas": { "lat": -15.7281, "lng": -70.1553 },
+      "precioReferencial": 25
+    },
+    {
+      "id": 6,
+      "nombre": "Torres de Cutimbo",
+      "categoria": "arqueologia",
+      "descripcion": "Sitio arqueológico con chullpas funerarias de las culturas Lupaca y Colla, ubicadas sobre una meseta con vista panorámica al altiplano. Destacan por sus pinturas rupestres y relieves de animales sagrados como el puma, la serpiente y el cóndor, representando los tres mundos andinos.",
+      "descripcionCorta": "Chullpas con pinturas rupestres y vistas al altiplano.",
+      "ubicacion": "A 22 km al sur de Puno",
+      "altitud": "4,023 m.s.n.m.",
+      "dato": "Las pinturas rupestres representan escenas de caza de hace más de 8,000 años.",
+      "actividades": ["Arqueología", "Pinturas rupestres", "Senderismo", "Fotografía panorámica"],
+      "imagen": "images/cutimbo.jpg",
+      "coordenadas": { "lat": -15.9167, "lng": -70.0167 },
+      "precioReferencial": 20
+    },
+    {
+      "id": 7,
+      "nombre": "Lampa — La Ciudad Rosada",
+      "categoria": "ciudad",
+      "descripcion": "Conocida como la 'Ciudad Rosada' por el color de sus construcciones coloniales de piedra rosada. Alberga la iglesia de Santiago Apóstol, que contiene una réplica de 'La Piedad' de Miguel Ángel y una colección de arte colonial. Sus calles empedradas y arquitectura virreinal la convierten en una joya del altiplano.",
+      "descripcionCorta": "La Ciudad Rosada con su réplica de La Piedad de Miguel Ángel.",
+      "ubicacion": "Provincia de Lampa, a 80 km de Puno",
+      "altitud": "3,892 m.s.n.m.",
+      "dato": "La iglesia contiene la única réplica autorizada de La Piedad de Miguel Ángel en Sudamérica.",
+      "actividades": ["Turismo colonial", "Visita a iglesia", "Museo municipal", "Puente colonial"],
+      "imagen": "images/lampa.jpg",
+      "coordenadas": { "lat": -15.3647, "lng": -70.3700 },
+      "precioReferencial": 15
+    },
+    {
+      "id": 8,
+      "nombre": "Chucuito — Templo de la Fertilidad",
+      "categoria": "ciudad",
+      "descripcion": "Pueblo colonial a orillas del Titicaca, conocido por su Templo de Inca Uyo o Templo de la Fertilidad, donde se exhiben monolitos fálicos de piedra. También posee hermosas iglesias coloniales como la de Nuestra Señora de la Asunción y Santo Domingo, que muestran la fusión del arte andino y español.",
+      "descripcionCorta": "Pueblo colonial con el Templo de la Fertilidad Inca Uyo.",
+      "ubicacion": "A 18 km al sur de Puno",
+      "altitud": "3,871 m.s.n.m.",
+      "dato": "Fue la capital del reino Lupaca y un importante centro administrativo inca.",
+      "actividades": ["Turismo colonial", "Templo Inca Uyo", "Iglesias coloniales", "Gastronomía lacustre"],
+      "imagen": "images/chucuito.jpg",
+      "coordenadas": { "lat": -15.8833, "lng": -69.8833 },
+      "precioReferencial": 15
+    }
+  ],
+
+  "cultura": [
+    {
+      "id": 1,
+      "nombre": "Festividad de la Virgen de la Candelaria",
+      "tipo": "festividad",
+      "descripcion": "La festividad más grande del Perú y una de las más importantes de Sudamérica. Declarada Patrimonio Cultural Inmaterial de la Humanidad por la UNESCO en 2014. Se celebra durante 18 días en febrero con procesiones religiosas, concursos de danzas y música que reúnen a más de 40,000 danzarines y 9,000 músicos de toda la región.",
+      "fecha": "Febrero (18 días)",
+      "reconocimiento": "Patrimonio Cultural Inmaterial de la Humanidad — UNESCO 2014",
+      "imagen": "images/candelaria.jpg",
+      "datos": [
+        "Más de 40,000 danzarines participan cada año",
+        "Más de 9,000 músicos en bandas y conjuntos",
+        "200+ conjuntos de danzas registrados",
+        "Atrae más de 100,000 visitantes nacionales e internacionales"
+      ]
+    },
+    {
+      "id": 2,
+      "nombre": "La Diablada",
+      "tipo": "danza",
+      "descripcion": "Danza emblemática que representa la lucha entre el bien y el mal, entre ángeles y diablos. Los danzarines portan elaboradas máscaras de yeso y trajes bordados con hilos de oro y plata que pueden pesar hasta 30 kilogramos. La coreografía simboliza los siete pecados capitales vencidos por el Arcángel San Miguel.",
+      "origen": "Puno — Altiplano peruano",
+      "imagen": "images/diablada.jpg",
+      "vestimenta": "Máscaras elaboradas con cuernos, dragones y sapos. Capas bordadas con pedrería, botas y pecheras de colores vivos.",
+      "datos": [
+        "Las máscaras pueden tomar hasta 2 meses en elaborarse",
+        "Un traje completo puede costar entre 2,000 y 10,000 soles",
+        "Es considerada la danza más representativa de la Candelaria"
+      ]
+    },
+    {
+      "id": 3,
+      "nombre": "La Morenada",
+      "tipo": "danza",
+      "descripcion": "Danza majestuosa que evoca la llegada de esclavos africanos al altiplano durante la colonia. Los danzarines llevan pesadas máscaras con ojos saltones y lengua afuera, simbolizando el sufrimiento. Las matracas que portan representan las cadenas de los esclavos. Es una de las danzas con mayor cantidad de participantes en la Candelaria.",
+      "origen": "Altiplano peruano-boliviano",
+      "imagen": "images/morenada.jpg",
+      "vestimenta": "Máscaras negras con ojos desorbitados, trajes con botas pesadas y matracas decoradas.",
+      "datos": [
+        "Los bloques de morenada pueden tener más de 500 danzarines",
+        "Las matracas producen un sonido rítmico característico",
+        "Los trajes incluyen bordados que cuentan historias"
+      ]
+    },
+    {
+      "id": 4,
+      "nombre": "Los Caporales",
+      "tipo": "danza",
+      "descripcion": "Danza enérgica y acrobática que representa al capataz de los esclavos en las minas y haciendas coloniales. Se caracteriza por saltos espectaculares, cascabeles en las botas y movimientos vigorosos. Las mujeres acompañan con polleras cortas y movimientos gráciles. Es especialmente popular entre los jóvenes.",
+      "origen": "Altiplano peruano-boliviano",
+      "imagen": "images/caporales.jpg",
+      "vestimenta": "Botas con cascabeles, sombreros, látigos simbólicos, trajes ajustados con bordados.",
+      "datos": [
+        "Es la danza más popular entre los jóvenes universitarios",
+        "Los cascabeles pueden pesar hasta 5 kilogramos por bota",
+        "Requiere gran condición física por los saltos y acrobacias"
+      ]
+    },
+    {
+      "id": 5,
+      "nombre": "Textiles Andinos",
+      "tipo": "artesania",
+      "descripcion": "El arte textil del altiplano puneño es uno de los más refinados del mundo andino. Cada comunidad tiene diseños, colores y técnicas propias que transmiten su identidad cultural. Los tejidos de Taquile fueron reconocidos por la UNESCO. Se utilizan telares de cintura y técnicas ancestrales que datan de miles de años, con tintes naturales extraídos de plantas y minerales.",
+      "imagen": "images/textiles.jpg",
+      "datos": [
+        "Los textiles de Taquile son Patrimonio Inmaterial UNESCO desde 2005",
+        "Un solo tejido puede tomar semanas o meses en completarse",
+        "Los colores se obtienen de plantas como la cochinilla, el molle y la chilca",
+        "Los diseños codifican información sobre estado civil, comunidad y estatus social"
+      ]
+    },
+    {
+      "id": 6,
+      "nombre": "Pueblos Quechua y Aymara",
+      "tipo": "comunidades",
+      "descripcion": "Puno es una región bicultural donde conviven dos de las civilizaciones andinas más importantes: los Quechua y los Aymara. Los Quechua, descendientes del Imperio Inca, habitan principalmente la zona norte. Los Aymara, con una tradición cultural milenaria anterior a los incas, predominan en la zona sur. Ambos pueblos mantienen vivas sus lenguas, tradiciones agrícolas, ceremonias rituales y sistemas de organización comunitaria como el Ayni (reciprocidad) y la Minka (trabajo colectivo).",
+      "imagen": "images/comunidades.jpg",
+      "datos": [
+        "El quechua y el aymara son lenguas oficiales del Perú junto al español",
+        "El sistema del Ayni (reciprocidad) sigue vigente en las comunidades",
+        "La cosmovisión andina divide el mundo en Hanan Pacha (mundo de arriba), Kay Pacha (mundo presente) y Uku Pacha (mundo interior)",
+        "Las ceremonias de Pago a la Tierra (Pachamama) se realizan regularmente"
+      ]
+    }
+  ],
+
+  "gastronomia": [
+    {
+      "id": 1,
+      "nombre": "Chuño",
+      "tipo": "plato",
+      "descripcion": "Papa deshidratada mediante un proceso ancestral de congelación y deshidratación al aire libre durante las heladas del altiplano. Es uno de los primeros alimentos procesados de la humanidad, con más de 2,000 años de antigüedad. Se prepara en sopas, guisos y como acompañamiento.",
+      "ingredientes": ["Papa amarga", "Heladas naturales", "Sol del altiplano"],
+      "preparacion": "Las papas se exponen a las heladas nocturnas del altiplano (-10°C) durante 3 noches, luego se pisan para eliminar el agua, se remojan en agua corriente por 2 semanas y finalmente se secan al sol. El proceso completo toma aproximadamente 1 mes.",
+      "imagen": "images/chuno.jpg",
+      "dato": "Puede conservarse hasta 20 años en condiciones adecuadas."
+    },
+    {
+      "id": 2,
+      "nombre": "Cuy Chactado",
+      "tipo": "plato",
+      "descripcion": "Plato emblemático del altiplano. El cuy (cobayo) entero se adoba con especias andinas y se fríe aplastado con piedras calientes hasta quedar crujiente por fuera y jugoso por dentro. Se sirve con papas doradas, ensalada y ají de huacatay.",
+      "ingredientes": ["Cuy entero", "Ajo", "Comino", "Ají panca", "Huacatay", "Papas", "Aceite"],
+      "preparacion": "El cuy se limpia y adoba con ajo, comino, ají y sal por al menos 2 horas. Se fríe en abundante aceite, presionando con una piedra plana para que se cocine uniformemente hasta quedar dorado y crujiente.",
+      "imagen": "images/cuy.jpg",
+      "dato": "El cuy ha sido criado en los Andes por más de 5,000 años."
+    },
+    {
+      "id": 3,
+      "nombre": "Trucha Frita del Titicaca",
+      "tipo": "plato",
+      "descripcion": "Trucha fresca del Lago Titicaca, sazonada con hierbas andinas y frita hasta lograr una piel dorada y crujiente. La trucha del Titicaca es especialmente valorada por su sabor delicado y textura firme, resultado de las aguas frías y puras del lago a 3,810 metros de altura.",
+      "ingredientes": ["Trucha fresca", "Limón", "Ajo", "Hierbas andinas", "Harina", "Papa", "Chuño"],
+      "preparacion": "La trucha se limpia, se marina con limón, ajo y sal. Se enharina ligeramente y se fríe en aceite caliente hasta que la piel quede crujiente. Se sirve con papas sancochadas, chuño y ensalada fresca.",
+      "imagen": "images/trucha.jpg",
+      "dato": "Las truchas fueron introducidas al Titicaca en 1939 y se adaptaron perfectamente."
+    },
+    {
+      "id": 4,
+      "nombre": "Pesque de Quinoa",
+      "tipo": "plato",
+      "descripcion": "Plato tradicional preparado con quinoa graneada, queso fresco puneño y leche. Es un alimento altamente nutritivo y reconfortante, ideal para el clima frío del altiplano. La quinoa puneña es considerada una de las mejores del mundo por su tamaño y contenido proteico.",
+      "ingredientes": ["Quinoa perlada", "Queso paria", "Leche fresca", "Mantequilla", "Huacatay"],
+      "preparacion": "La quinoa se lava varias veces para eliminar la saponina (amargor). Se cocina en agua hasta que reviente. Se mezcla con queso paria desmenuzado, leche y mantequilla, revolviendo hasta obtener una textura cremosa. Se sirve caliente.",
+      "imagen": "images/pesque.jpg",
+      "dato": "La quinoa contiene los 9 aminoácidos esenciales y fue declarada 'grano de oro' por la NASA."
+    },
+    {
+      "id": 5,
+      "nombre": "Api con Pastel",
+      "tipo": "bebida",
+      "descripcion": "Bebida caliente y espesa preparada con maíz morado, canela, clavo de olor y azúcar. Se acompaña con pasteles fritos rellenos de queso. Es el desayuno y merienda favorita en las mañanas frías de Puno, especialmente durante las fiestas patronales y ferias dominicales.",
+      "ingredientes": ["Maíz morado", "Canela", "Clavo de olor", "Azúcar", "Harina de maíz", "Naranja", "Piña"],
+      "preparacion": "El maíz morado se hierve con canela y clavo por 45 minutos. Se cuela y se espesa con harina de maíz disuelta. Se endulza al gusto y se sirve bien caliente acompañado de pasteles fritos de queso.",
+      "imagen": "images/api.jpg",
+      "dato": "El maíz morado es rico en antocianinas, poderosos antioxidantes naturales."
+    },
+    {
+      "id": 6,
+      "nombre": "Mazamorra de Calabaza",
+      "tipo": "postre",
+      "descripcion": "Postre tradicional del altiplano preparado con calabaza (zapallo macre), chancaca, canela y clavo de olor. Se cocina a fuego lento hasta obtener una textura suave y dulce. Es un postre reconfortante que se consume especialmente en Semana Santa y festividades patronales.",
+      "ingredientes": ["Calabaza (zapallo macre)", "Chancaca (panela)", "Canela", "Clavo de olor", "Cáscara de naranja"],
+      "preparacion": "La calabaza se pela y corta en trozos. Se cocina a fuego lento con chancaca derretida, canela, clavo y cáscara de naranja hasta que la calabaza se deshaga y forme una mazamorra espesa y aromática.",
+      "imagen": "images/mazamorra.jpg",
+      "dato": "La chancaca es panela de caña sin refinar, utilizada desde tiempos coloniales."
+    },
+    {
+      "id": 7,
+      "nombre": "Moraya",
+      "tipo": "plato",
+      "descripcion": "Variante blanca del chuño, considerada un producto gourmet andino. Se obtiene remojando las papas congeladas en agua corriente de manantial durante semanas, lo que elimina el color y el sabor amargo. Es más suave y delicada que el chuño negro y se usa en preparaciones especiales.",
+      "ingredientes": ["Papa dulce", "Agua de manantial", "Heladas naturales", "Sol"],
+      "preparacion": "Proceso similar al chuño pero las papas se remojan en pozas de agua corriente de manantial por 30 días después de la congelación. Esto blanquea la papa y suaviza su sabor. Luego se seca al sol intenso del altiplano.",
+      "imagen": "images/moraya.jpg",
+      "dato": "La moraya se consideraba un alimento de élite en el Imperio Inca."
+    }
+  ],
+
+  "comunidades": [
+    {
+      "id": 1,
+      "nombre": "Pueblo Quechua",
+      "poblacion": "Aproximadamente 800,000 hablantes en la región Puno",
+      "ubicacion": "Zona norte de la región Puno (provincias de Melgar, Azángaro, Carabaya, Sandia)",
+      "descripcion": "Descendientes directos del Tawantinsuyu (Imperio Inca), los quechuas de Puno mantienen vivas sus tradiciones agrícolas, textiles y rituales. Su lengua, el runasimi, es hablada por millones en los Andes.",
+      "contribuciones": [
+        "Sistema agrícola de andenes y waru-warus",
+        "Textilería con técnicas ancestrales",
+        "Medicina tradicional con plantas nativas",
+        "Música con instrumentos como la quena, zampoña y charango",
+        "Sistema de reciprocidad: Ayni y Minka"
+      ]
+    },
+    {
+      "id": 2,
+      "nombre": "Pueblo Aymara",
+      "poblacion": "Aproximadamente 500,000 hablantes en la región Puno",
+      "ubicacion": "Zona sur de la región Puno (provincias de Chucuito, Yunguyo, El Collao, Huancané)",
+      "descripcion": "Civilización milenaria anterior al Imperio Inca, los Aymara son conocidos por su resiliencia cultural y su profunda conexión con el Lago Titicaca. Fueron los constructores de las chullpas de Sillustani y Cutimbo.",
+      "contribuciones": [
+        "Construcción de las chullpas funerarias",
+        "Técnica de deshidratación del chuño y la moraya",
+        "Navegación ancestral en el Lago Titicaca",
+        "Arquitectura en piedra sin argamasa",
+        "Sistema de organización social del Ayllu"
+      ]
+    }
+  ],
+
+  "geografia": {
+    "descripcion": "Puno se ubica en el sureste del Perú, en la meseta del Collao a orillas del Lago Titicaca. Su territorio abarca parte del altiplano andino y las cordilleras Carabaya y Apolobamba, con altitudes que van desde los 3,812 hasta los 5,500 metros sobre el nivel del mar.",
+    "datos": {
+      "capital": "Puno",
+      "altitud": "3,827 m.s.n.m.",
+      "superficie": "71,999 km²",
+      "poblacion": "Aproximadamente 1,200,000 habitantes",
+      "clima": "Frío y seco, con temperaturas entre -5°C y 18°C",
+      "provincias": 13,
+      "distritos": 110
+    },
+    "cordilleras": ["Cordillera de Carabaya", "Cordillera de Apolobamba"],
+    "centroMapa": { "lat": -15.8402, "lng": -70.0219 },
+    "zoom": 9
+  }
+}

@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="es" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Puno Digital | Plataforma Web Turística y Cultural</title>
+    <meta name="description" content="Descubre la magia de Puno, la Capital Folclórica del Perú. Explora el Lago Titicaca, nuestra cultura viva y deliciosa gastronomía.">
+    <meta name="keywords" content="Puno, Lago Titicaca, Turismo Perú, Candelaria, Cultura Quechua, Cultura Aymara">
+    
+    <!-- Open Graph Tags -->
+    <meta property="og:title" content="Puno Digital | Magia y Cultura">
+    <meta property="og:description" content="Plataforma interactiva para explorar Puno, el Lago Titicaca y su riqueza cultural.">
+    <meta property="og:type" content="website">
+    
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar navbar-expand-lg fixed-top" id="mainNavbar">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">
+                <span class="brand-icon">🏔️</span> Puno Digital
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
+                    <li class="nav-item"><a class="nav-link" href="destinos.html">Destinos</a></li>
+                    <li class="nav-item"><a class="nav-link" href="cultura.html">Cultura</a></li>
+                    <li class="nav-item"><a class="nav-link" href="gastronomia.html">Gastronomía</a></li>
+                    <li class="nav-item"><a class="nav-link" href="itinerario.html">Itinerario</a></li>
+                </ul>
+                <button class="btn ms-3" id="themeToggle" aria-label="Cambiar tema">
+                    <span id="themeIcon">🌙</span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <section class="hero">
+        <div class="hero-content">
+            <span class="hero-badge">CAPITAL FOLCLÓRICA DEL PERÚ</span>
+            <h1>Descubre la Magia de <span class="highlight">Puno</span></h1>
+            <p>Embárcate en un viaje inolvidable al techo del mundo. Explora el majestuoso Lago Titicaca, sumérgete en tradiciones milenarias y vive la cultura andina en su máxima expresión.</p>
+            <div class="hero-buttons">
+                <a href="destinos.html" class="btn btn-puno">Explorar Destinos</a>
+                <a href="itinerario.html" class="btn btn-puno-outline">Planifica tu Viaje</a>
+            </div>
+        </div>
+        <a href="#explore" class="hero-scroll"><i class="fas fa-chevron-down"></i></a>
+    </section>
+
+    <!-- CAROUSEL SECTION -->
+    <section id="explore" class="section-padding bg-section">
+        <div class="container">
+            <h2 class="section-title animate-on-scroll slide-left">Lo Mejor de <span>Nuestro Altiplano</span></h2>
+            <div class="section-divider animate-on-scroll scale-in"></div>
+            <p class="section-subtitle animate-on-scroll slide-right">Un vistazo a los tesoros que esperan por ti en la región Puno.</p>
+
+            <div id="carouselPuno" class="carousel slide carousel-puno animate-on-scroll scale-in" data-bs-ride="carousel">
+                <div class="carousel-indicators">
+                    <button type="button" data-bs-target="#carouselPuno" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Lago Titicaca"></button>
+                    <button type="button" data-bs-target="#carouselPuno" data-bs-slide-to="1" aria-label="Islas de los Uros"></button>
+                    <button type="button" data-bs-target="#carouselPuno" data-bs-slide-to="2" aria-label="Virgen de la Candelaria"></button>
+                </div>
+                <div class="carousel-inner">
+                    <!-- Slide 1 -->
+                    <div class="carousel-item active">
+                        <!-- IMAGEN: Reemplazar el div placeholder por <img src="images/titicaca-banner.jpg" alt="Lago Titicaca"> -->
+                        <div class="carousel-placeholder carousel-placeholder-1">Lago Titicaca</div>
+                        <div class="carousel-caption d-none d-md-block">
+                            <h5>El Lago Navegable Más Alto del Mundo</h5>
+                            <p>A 3,812 m.s.n.m., el Lago Titicaca es un espejo del cielo y cuna de leyendas incas.</p>
+                        </div>
+                    </div>
+                    <!-- Slide 2 -->
+                    <div class="carousel-item">
+                        <!-- IMAGEN: Reemplazar el div placeholder por <img src="images/uros-banner.jpg" alt="Islas de los Uros"> -->
+                        <div class="carousel-placeholder carousel-placeholder-2">Islas de los Uros</div>
+                        <div class="carousel-caption d-none d-md-block">
+                            <h5>Islas Flotantes Milenarias</h5>
+                            <p>Comunidades ancestrales que construyen su hogar sobre las aguas usando la planta de totora.</p>
+                        </div>
+                    </div>
+                    <!-- Slide 3 -->
+                    <div class="carousel-item">
+                        <!-- IMAGEN: Reemplazar el div placeholder por <img src="images/candelaria-banner.jpg" alt="Candelaria"> -->
+                        <div class="carousel-placeholder carousel-placeholder-3">Festividad de la Candelaria</div>
+                        <div class="carousel-caption d-none d-md-block">
+                            <h5>Cultura Viva Patrimonio de la Humanidad</h5>
+                            <p>Más de 40,000 danzarines y músicos celebran la mayor fiesta folclórica del Perú.</p>
+                        </div>
+                    </div>
+                </div>
+                <button class="carousel-control-prev" type="button" data-bs-target="#carouselPuno" data-bs-slide="prev">
+                    <i class="fas fa-chevron-left"></i>
+                    <span class="visually-hidden">Anterior</span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#carouselPuno" data-bs-slide="next">
+                    <i class="fas fa-chevron-right"></i>
+                    <span class="visually-hidden">Siguiente</span>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- FEATURES SECTION -->
+    <section class="section-padding">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="feature-card animate-on-scroll slide-left">
+                        <div class="feature-icon">
+                            <i class="fas fa-mountain"></i>
+                        </div>
+                        <h4>Destinos Naturales</h4>
+                        <p>Desde el imponente Titicaca hasta las misteriosas chullpas de Sillustani rodeadas de lagunas.</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="feature-card animate-on-scroll scale-in delay-2">
+                        <div class="feature-icon">
+                            <i class="fas fa-masks-theater"></i>
+                        </div>
+                        <h4>Cultura Viva</h4>
+                        <p>Danzas ancestrales, majestuosos trajes y una herencia milenaria que late en cada celebración.</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="feature-card animate-on-scroll slide-right delay-3">
+                        <div class="feature-icon">
+                            <i class="fas fa-utensils"></i>
+                        </div>
+                        <h4>Gastronomía Única</h4>
+                        <p>Sabores andinos auténticos con ingredientes nativos como la quinoa, la trucha y el chuño milenario.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- STATS SECTION -->
+    <section class="stats-section">
+        <div class="container">
+            <div class="row">
+                <div class="col-6 col-md-3">
+                    <div class="stat-item animate-on-scroll scale-in">
+                        <div class="stat-number" data-target="3810" data-suffix="m">0</div>
+                        <div class="stat-label">Altitud Mínima</div>
+                    </div>
+                </div>
+                <div class="col-6 col-md-3">
+                    <div class="stat-item animate-on-scroll scale-in delay-2">
+                        <div class="stat-number" data-target="200" data-suffix="+">0</div>
+                        <div class="stat-label">Danzas Típicas</div>
+                    </div>
+                </div>
+                <div class="col-6 col-md-3">
+                    <div class="stat-item animate-on-scroll scale-in delay-3">
+                        <div class="stat-number" data-target="13" data-suffix="">0</div>
+                        <div class="stat-label">Provincias</div>
+                    </div>
+                </div>
+                <div class="col-6 col-md-3">
+                    <div class="stat-item animate-on-scroll scale-in delay-4">
+                        <div class="stat-number" data-target="1000000" data-suffix="+">0</div>
+                        <div class="stat-label">Visitantes al Año</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- DESTINATIONS PREVIEW -->
+    <section class="section-padding bg-section">
+        <div class="container">
+            <h2 class="section-title animate-on-scroll slide-left">Explora <span>Puno</span></h2>
+            <div class="section-divider animate-on-scroll scale-in"></div>
+            <p class="section-subtitle animate-on-scroll slide-right">Descubre algunos de los lugares más emblemáticos de la región.</p>
+
+            <div class="row g-4 mt-2">
+                <!-- Card 1 -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="card card-puno animate-on-scroll slide-left">
+                        <div class="card-img-wrapper">
+                            <!-- IMAGEN: Reemplazar el div placeholder por <img src="images/titicaca-card.jpg" class="card-img-top" alt="Lago Titicaca"> -->
+                            <div class="card-img-placeholder" style="background: linear-gradient(to right, #4A90C4, #1B4D7A)">Lago Titicaca</div>
+                            <div class="card-img-overlay-badge">
+                                <span class="badge badge-puno badge-naturaleza">Naturaleza</span>
+                            </div>
+                        </div>
+                        <div class="card-body">
+                            <h5 class="card-title">Lago Titicaca</h5>
+                            <p class="card-text">El lago navegable más alto del mundo, cuna de la civilización inca.</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Card 2 -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="card card-puno animate-on-scroll scale-in delay-2">
+                        <div class="card-img-wrapper">
+                            <!-- IMAGEN: Reemplazar el div placeholder por <img src="images/uros-card.jpg" class="card-img-top" alt="Uros"> -->
+                            <div class="card-img-placeholder" style="background: linear-gradient(to right, #D4A017, #8B3A2F)">Islas Flotantes de los Uros</div>
+                            <div class="card-img-overlay-badge">
+                                <span class="badge badge-puno badge-cultural">Cultura Viva</span>
+                            </div>
+                        </div>
+                        <div class="card-body">
+                            <h5 class="card-title">Islas de los Uros</h5>
+                            <p class="card-text">Comunidad ancestral que vive en islas construidas a base de totora.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="col-lg-4 col-md-6 mx-auto">
+                    <div class="card card-puno animate-on-scroll slide-right delay-3">
+                        <div class="card-img-wrapper">
+                            <!-- IMAGEN: Reemplazar el div placeholder por <img src="images/taquile-card.jpg" class="card-img-top" alt="Taquile"> -->
+                            <div class="card-img-placeholder" style="background: linear-gradient(to right, #4A7043, #7CB342)">Isla Taquile</div>
+                            <div class="card-img-overlay-badge">
+                                <span class="badge badge-puno badge-cultural">Cultura Viva</span>
+                            </div>
+                        </div>
+                        <div class="card-body">
+                            <h5 class="card-title">Isla Taquile</h5>
+                            <p class="card-text">Famosa mundialmente por su arte textil, reconocido por la UNESCO.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="text-center mt-5">
+                <a href="destinos.html" class="btn btn-puno animate-on-scroll scale-in">Ver Todos los Destinos</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-4 mb-4">
+                    <h5>🏔️ Puno Digital</h5>
+                    <p>Plataforma web turística y cultural interactiva dedicada a promover la riqueza de la región Puno, Perú.</p>
+                    <div class="social-links">
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                        <a href="#" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
+                    </div>
+                </div>
+                <div class="col-lg-4 mb-4">
+                    <h5>Explorar</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="index.html"><i class="fas fa-chevron-right me-2"></i>Inicio</a></li>
+                        <li><a href="destinos.html"><i class="fas fa-chevron-right me-2"></i>Destinos Turísticos</a></li>
+                        <li><a href="cultura.html"><i class="fas fa-chevron-right me-2"></i>Cultura y Tradiciones</a></li>
+                        <li><a href="gastronomia.html"><i class="fas fa-chevron-right me-2"></i>Gastronomía</a></li>
+                        <li><a href="itinerario.html"><i class="fas fa-chevron-right me-2"></i>Planifica tu Viaje</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-4 mb-4">
+                    <h5>Contacto</h5>
+                    <p><i class="fas fa-map-marker-alt me-2 text-puno-gold"></i>Puno, Perú — 3,827 m.s.n.m.</p>
+                    <p><i class="fas fa-envelope me-2 text-puno-gold"></i>info@punodigital.pe</p>
+                    <p><i class="fas fa-phone me-2 text-puno-gold"></i>+51 951 000 000</p>
+                </div>
+            </div>
+            <hr>
+            <div class="text-center">
+                <p>&copy; <span id="currentYear">2025</span> Puno Digital — Proyecto Universitario | Ingeniería de Sistemas</p>
+                <p class="small mb-0">Con respeto y reconocimiento a los pueblos Quechua y Aymara y su invaluable contribución cultural.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- SCRIPTS -->
+    <button id="backToTop" aria-label="Volver arriba"><i class="fas fa-chevron-up"></i></button>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>

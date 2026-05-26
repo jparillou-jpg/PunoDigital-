@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="es" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Planifica tu Viaje | Puno Digital</title>
+    <meta name="description" content="Planifica tu itinerario perfecto a Puno. Calcula tu presupuesto y organiza tus visitas al Lago Titicaca, Sillustani y más.">
+    
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar navbar-expand-lg fixed-top" id="mainNavbar">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">
+                <span class="brand-icon">🏔️</span> Puno Digital
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
+                    <li class="nav-item"><a class="nav-link" href="destinos.html">Destinos</a></li>
+                    <li class="nav-item"><a class="nav-link" href="cultura.html">Cultura</a></li>
+                    <li class="nav-item"><a class="nav-link" href="gastronomia.html">Gastronomía</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="itinerario.html">Itinerario</a></li>
+                </ul>
+                <button class="btn ms-3" id="themeToggle" aria-label="Cambiar tema">
+                    <span id="themeIcon">🌙</span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- PAGE HEADER -->
+    <header class="page-header">
+        <div class="page-header-content animate-on-scroll fadeInUp">
+            <h1>Planifica tu <span class="highlight">Viaje</span></h1>
+            <p>Diseña tu itinerario perfecto. Cuéntanos qué lugares quieres visitar y te ayudaremos a organizar tu aventura.</p>
+            <div class="breadcrumb-puno">
+                <a href="index.html">Inicio</a> <span>/</span> <span>Itinerario</span>
+            </div>
+        </div>
+    </header>
+
+    <!-- FORMULARIO -->
+    <section class="section-padding">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-lg-10">
+                    
+                    <div class="alert alert-success d-none mb-4" id="successAlert" role="alert">
+                        <i class="fas fa-check-circle me-2"></i>
+                        ¡Excelente! Tu itinerario ha sido generado exitosamente. Revisa los detalles abajo.
+                    </div>
+
+                    <div class="card card-puno p-4 p-md-5 animate-on-scroll scale-in">
+                        <form id="itineraryForm" class="form-puno" novalidate>
+                            
+                            <h4 class="mb-4 text-puno-blue"><i class="fas fa-user-circle me-2"></i>Datos Personales</h4>
+                            <div class="row g-4 mb-5">
+                                <div class="col-md-6">
+                                    <label for="nombreInput" class="form-label">Nombre completo</label>
+                                    <input type="text" class="form-control" id="nombreInput" required minlength="3" pattern="[a-zA-ZáéíóúÁÉÍÓÚñÑ ]+">
+                                    <div class="invalid-feedback">Por favor ingresa un nombre válido (solo letras).</div>
+                                </div>
+                                <div class="col-md-6">
+                                    <label for="emailInput" class="form-label">Correo electrónico</label>
+                                    <input type="email" class="form-control" id="emailInput" required>
+                                    <div class="invalid-feedback">Ingresa un correo electrónico válido.</div>
+                                </div>
+                            </div>
+
+                            <h4 class="mb-4 text-puno-blue"><i class="fas fa-calendar-alt me-2"></i>Detalles del Viaje</h4>
+                            <div class="row g-4 mb-5">
+                                <div class="col-md-4">
+                                    <label for="fechaInput" class="form-label">Fecha de llegada</label>
+                                    <input type="date" class="form-control" id="fechaInput" required>
+                                    <div class="invalid-feedback">Selecciona una fecha futura.</div>
+                                </div>
+                                <div class="col-md-4">
+                                    <label for="diasInput" class="form-label">Número de días</label>
+                                    <input type="number" class="form-control" id="diasInput" min="1" max="15" required>
+                                    <div class="invalid-feedback">Ingresa entre 1 y 15 días.</div>
+                                </div>
+                                <div class="col-md-4">
+                                    <label for="viajerosInput" class="form-label">Número de viajeros</label>
+                                    <input type="number" class="form-control" id="viajerosInput" min="1" max="20" required>
+                                    <div class="invalid-feedback">Ingresa entre 1 y 20 personas.</div>
+                                </div>
+                            </div>
+
+                            <h4 class="mb-4 text-puno-blue"><i class="fas fa-map-marked-alt me-2"></i>Preferencias</h4>
+                            <div class="row g-4 mb-4">
+                                <div class="col-md-6">
+                                    <label for="presupuestoInput" class="form-label">Presupuesto estimado (diario por persona)</label>
+                                    <select class="form-select" id="presupuestoInput" required>
+                                        <option value="" selected disabled>Selecciona una opción...</option>
+                                        <option value="economico">Mochilero / Económico ($50 - $100)</option>
+                                        <option value="moderado">Turista / Moderado ($100 - $200)</option>
+                                        <option value="premium">Lujo / Premium ($200 - $400)</option>
+                                    </select>
+                                    <div class="invalid-feedback">Por favor selecciona un rango de presupuesto.</div>
+                                </div>
+                                <div class="col-md-6">
+                                    <label class="form-label">Destinos de interés (selecciona al menos 1)</label>
+                                    <div class="p-3 border rounded border-color bg-card" id="checkboxGroup">
+                                        <div class="form-check mb-2">
+                                            <input class="form-check-input dest-check" type="checkbox" value="1" id="dest1" data-name="Lago Titicaca">
+                                            <label class="form-check-label" for="dest1">Lago Titicaca</label>
+                                        </div>
+                                        <div class="form-check mb-2">
+                                            <input class="form-check-input dest-check" type="checkbox" value="2" id="dest2" data-name="Islas de los Uros">
+                                            <label class="form-check-label" for="dest2">Islas de los Uros</label>
+                                        </div>
+                                        <div class="form-check mb-2">
+                                            <input class="form-check-input dest-check" type="checkbox" value="3" id="dest3" data-name="Isla Taquile">
+                                            <label class="form-check-label" for="dest3">Isla Taquile</label>
+                                        </div>
+                                        <div class="form-check mb-2">
+                                            <input class="form-check-input dest-check" type="checkbox" value="4" id="dest4" data-name="Isla Amantaní">
+                                            <label class="form-check-label" for="dest4">Isla Amantaní</label>
+                                        </div>
+                                        <div class="form-check mb-2">
+                                            <input class="form-check-input dest-check" type="checkbox" value="5" id="dest5" data-name="Sillustani">
+                                            <label class="form-check-label" for="dest5">Sillustani</label>
+                                        </div>
+                                        <div class="form-check mb-2">
+                                            <input class="form-check-input dest-check" type="checkbox" value="6" id="dest6" data-name="Torres de Cutimbo">
+                                            <label class="form-check-label" for="dest6">Cutimbo</label>
+                                        </div>
+                                        <div class="form-check">
+                                            <input class="form-check-input dest-check" type="checkbox" value="7" id="dest7" data-name="Lampa">
+                                            <label class="form-check-label" for="dest7">Lampa</label>
+                                        </div>
+                                        <div class="invalid-feedback" id="destError">Selecciona al menos un destino.</div>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="row g-4 mb-5">
+                                <div class="col-12">
+                                    <label for="preferenciasInput" class="form-label">Comentarios o necesidades especiales (Opcional)</label>
+                                    <textarea class="form-control" id="preferenciasInput" rows="3" placeholder="Alergias, movilidad reducida, intereses específicos..."></textarea>
+                                </div>
+                            </div>
+
+                            <button type="submit" class="btn btn-puno w-100 py-3" id="btnSubmit">
+                                <i class="fas fa-magic me-2"></i>Generar Mi Itinerario Mágico
+                            </button>
+                        </form>
+                    </div>
+
+                    <!-- RESULTADOS -->
+                    <div id="resultsContainer" class="mt-5 d-none">
+                        
+                        <div id="budgetResult" class="budget-result mb-5">
+                            <div class="budget-label">Presupuesto Estimado Total</div>
+                            <div class="budget-total text-puno-gold" id="budgetAmount">$0</div>
+                            <p class="mb-0 small text-white opacity-75">Incluye alojamiento básico, alimentación y tickets de los destinos seleccionados para <span id="resViajeros">0</span> personas por <span id="resDias">0</span> días.</p>
+                        </div>
+
+                        <h3 class="mb-4 text-puno-blue fw-bold text-center">Tu Ruta Sugerida</h3>
+                        <div id="itineraryPreview" class="itinerary-preview">
+                            <!-- JS insertará el itinerario aquí -->
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-4 mb-4">
+                    <h5>🏔️ Puno Digital</h5>
+                    <p>Plataforma web turística y cultural interactiva dedicada a promover la riqueza de la región Puno, Perú.</p>
+                    <div class="social-links">
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                        <a href="#" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
+                    </div>
+                </div>
+                <div class="col-lg-4 mb-4">
+                    <h5>Explorar</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="index.html"><i class="fas fa-chevron-right me-2"></i>Inicio</a></li>
+                        <li><a href="destinos.html"><i class="fas fa-chevron-right me-2"></i>Destinos Turísticos</a></li>
+                        <li><a href="cultura.html"><i class="fas fa-chevron-right me-2"></i>Cultura y Tradiciones</a></li>
+                        <li><a href="gastronomia.html"><i class="fas fa-chevron-right me-2"></i>Gastronomía</a></li>
+                        <li><a href="itinerario.html"><i class="fas fa-chevron-right me-2"></i>Planifica tu Viaje</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-4 mb-4">
+                    <h5>Contacto</h5>
+                    <p><i class="fas fa-map-marker-alt me-2 text-puno-gold"></i>Puno, Perú — 3,827 m.s.n.m.</p>
+                    <p><i class="fas fa-envelope me-2 text-puno-gold"></i>info@punodigital.pe</p>
+                    <p><i class="fas fa-phone me-2 text-puno-gold"></i>+51 951 000 000</p>
+                </div>
+            </div>
+            <hr>
+            <div class="text-center">
+                <p>&copy; <span id="currentYear">2025</span> Puno Digital — Proyecto Universitario | Ingeniería de Sistemas</p>
+                <p class="small mb-0">Con respeto y reconocimiento a los pueblos Quechua y Aymara y su invaluable contribución cultural.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- SCRIPTS -->
+    <button id="backToTop" aria-label="Volver arriba"><i class="fas fa-chevron-up"></i></button>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/itinerario.js"></script>
+</body>
+</html>
